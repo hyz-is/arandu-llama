@@ -157,7 +157,7 @@ func TestTeacherForcedNativeSoftmaxAndFeatures(t *testing.T) {
 	options := captureOptions()
 	got := capture(t, model, tokens, positions, options)
 	if got.Tensor != "result_norm" || got.DType != "f32" || got.Width != fixtureWidth || got.Vocabulary != fixtureVocabulary ||
-		got.Version != llama.TeacherCaptureVersion || !strings.Contains(got.Version, "90c26fcd") || got.Quantisation == "" ||
+		got.Version != llama.TeacherCaptureVersion || !strings.Contains(got.Version, "adfffbe4") || got.Quantisation == "" ||
 		len(got.ModelSHA256) != 64 || len(got.SnapshotDigest) != 64 || got.TokenDigest != llama.TeacherTokenDigest(tokens, positions) {
 		t.Fatalf("incomplete capture identity: %+v", got)
 	}

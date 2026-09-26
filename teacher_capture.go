@@ -28,7 +28,7 @@ import (
 
 // TeacherCaptureVersion identifies full-row gold-prefix decoding, FP32 graph
 // features, full-vocabulary Float64 softmax and deterministic top-k tie order.
-const TeacherCaptureVersion = "arandu-llama.teacher-forced.v2/llama.cpp.90c26fcd"
+const TeacherCaptureVersion = "arandu-llama.teacher-forced.v2/llama.cpp.adfffbe4"
 
 // TeacherModel owns verified, adapter-free teacher weights. Close releases the
 // weights before loading another teacher; captures on one model are serialized.
